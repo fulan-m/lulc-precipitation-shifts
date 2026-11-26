@@ -1,0 +1,23 @@
+==================================================================
+SUMMARY — PERIOD: wet | Buffer: 20km
+Land-use CSV : DAEE_MAPBIOMAS_USOS_20KM.csv
+Stability CSV: stability_20km.csv
+==================================================================
+
+n Macro = 111 | n Fine = 111
+
+==================== ARCHITECTURES ====================
+Macro) manual  ->  
+Fine)  manual  ->  
+
+==================== R2 / R2 adjusted ====================
+Macro) R2 = 0.1914   R2adj = 0.1448
+Fine)  R2 = 0.2024   R2adj = 0.1313
+
+==================== MORAN's I (k=5) ====================
+Macro) I =    NA   p = 0.0063
+Fine)  I = 0.1199   p = 0.0095
+==================== MULTIPLE TESTING (alpha=0.05) ====================
+Macro) raw = 1 | FDR-BH = 1 | FDR-BY = 0 | Bonferroni = 1  (of 6 paths)
+Fine)  raw = 1 | FDR-BH = 0 | FDR-BY = 0 | Bonferroni = 0  (of 9 paths)
+==================================================================

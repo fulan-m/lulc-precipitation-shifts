@@ -1,0 +1,35 @@
+==================================================================
+ARCHITECTURES — MACRO + FINE | Buffer: 30km
+Generated: 2026-11-26 13:05:34.159646
+==================================================================
+
+==================== MACRO MODEL [manual] ====================
+
+slope_rain ~ ni_slp + nvai_slp + pi_slp + pci_slp + tci_slp + wi_slp
+ni_slp ~~ nvai_slp + pi_slp + pci_slp + tci_slp + wi_slp
+nvai_slp ~~ pi_slp + pci_slp + tci_slp + wi_slp
+pi_slp ~~ pci_slp + tci_slp + wi_slp
+pci_slp ~~ tci_slp + wi_slp
+tci_slp ~~ wi_slp
+
+
+==================== FINE MODEL [manual] ====================
+
+slope_rain ~ ff_slp + w_slp + nvai_slp + pi_slp + pci_slp + sc_slp + s_slp + otc_slp + wi_slp
+ff_slp ~~ w_slp + nvai_slp + pi_slp + pci_slp + sc_slp + s_slp + otc_slp + wi_slp
+w_slp ~~ nvai_slp + pi_slp + pci_slp + sc_slp + s_slp + otc_slp + wi_slp
+nvai_slp ~~ pi_slp + pci_slp + sc_slp + s_slp + otc_slp + wi_slp
+pi_slp ~~ pci_slp + sc_slp + s_slp + otc_slp + wi_slp
+pci_slp ~~ sc_slp + s_slp + otc_slp + wi_slp
+sc_slp ~~ s_slp + otc_slp + wi_slp
+s_slp ~~ otc_slp + wi_slp
+otc_slp ~~ wi_slp
+
+
+==================================================================
+Notes:
+  - No PCNM, no MEM, no variance partitioning.
+  - Moran's I is a residual diagnostic; it does not enter the model.
+  - All computed _slp columns (macro and fine) are available;
+    the manual string selects which enter the FINE model.
+==================================================================
