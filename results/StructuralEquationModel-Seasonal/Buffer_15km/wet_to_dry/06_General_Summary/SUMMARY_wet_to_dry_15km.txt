@@ -11,13 +11,13 @@ Macro) manual  ->
 Fine)  manual  ->  
 
 ==================== R2 / R2 adjusted ====================
-Macro) R2 = 0.2282   R2adj = 0.1837
-Fine)  R2 = 0.2607   R2adj = 0.1948
+Macro) R2 = 0.0971   R2adj = 0.0450
+Fine)  R2 = 0.1616   R2adj = 0.0869
 
 ==================== MORAN's I (k=5) ====================
-Macro) I =    NA   p = 0.0458
-Fine)  I = 0.0705   p = 0.0740
+Macro) I =    NA   p = 0.0002
+Fine)  I = 0.1846   p = 0.0002
 ==================== MULTIPLE TESTING (alpha=0.05) ====================
-Macro) raw = 3 | FDR-BH = 2 | FDR-BY = 1 | Bonferroni = 1  (of 6 paths)
-Fine)  raw = 3 | FDR-BH = 1 | FDR-BY = 0 | Bonferroni = 1  (of 9 paths)
+Macro) raw = 1 | FDR-BH = 0 | FDR-BY = 0 | Bonferroni = 0  (of 6 paths)
+Fine)  raw = 0 | FDR-BH = 0 | FDR-BY = 0 | Bonferroni = 0  (of 9 paths)
 ==================================================================

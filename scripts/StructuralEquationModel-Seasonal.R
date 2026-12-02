@@ -469,7 +469,7 @@ run_period_pipeline <- function(buffer_label, period_name, slope_column,
                         slope_use = NA_real_, num_years_use = ny))
     }
     data.frame(st_code = unique(data$st_code), mb_class = unique(data$mb_class),
-               slope_use = mkttest(data$mb_area)[[1]],  # Sen's slope by position
+               slope_use = mkttest(data$mb_area)[["Sen's slope"]],  # Sen's slope by position
                num_years_use = ny)
   }
   use_trends <- table_final %>% group_by(st_code, mb_class) %>% do(sen_slope_use(.))
@@ -482,7 +482,7 @@ run_period_pipeline <- function(buffer_label, period_name, slope_column,
                         slope_rain = NA_real_, num_years_rain = ny))
     }
     data.frame(st_code = unique(data$ST_CODE), period = period_name,
-               slope_rain = mkttest(data$VALUES)[[1]],
+               slope_rain = mkttest(data$VALUES)[["Sen's slope"]],
                num_years_rain = ny)
   }
   seasonal_rain_trends <- lapply(names(seasonal_periods), function(nm) {
