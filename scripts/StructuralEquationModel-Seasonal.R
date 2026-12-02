@@ -11,7 +11,7 @@ library(spdep); library(car); library(jsonlite)
 suppressPackageStartupMessages(library(trend))
 
 # ---------------- Paths ----------------
-base_dir      <- "C:/Users/Mateus/OneDrive/Projetos/002_AraPresSao/lulc-precipitation-shifts"
+base_dir      <- "your_local_path/lulc-precipitation-shifts"
 stations_shp  <- file.path(base_dir, "data/daee-stations/daee-stations.shp")
 stations_json <- file.path(base_dir, "data/daee-stations/daee-stations.json")
 monthly_dir   <- file.path(base_dir, "data/SPAguasCHIRPSCorrectedWithBias")
